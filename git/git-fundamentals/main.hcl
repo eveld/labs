@@ -5,14 +5,14 @@ resource "lab" "git_fundamentals" {
 
   settings {
     timelimit {
-      duration = 90m
-      extend = 15m
+      duration = "90m"
+      extend = "15m"
       show_timer = true
     }
 
     idle {
       enabled = true
-      timeout = 5m
+      timeout = "5m"
       show_warning = true
     }
 
