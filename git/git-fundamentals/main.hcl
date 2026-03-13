@@ -6,7 +6,7 @@ resource "lab" "git_fundamentals" {
   settings {
     timelimit {
       duration = "90m"
-      extend = 15m
+      extend = "15m"
       show_timer = true
     }
 
